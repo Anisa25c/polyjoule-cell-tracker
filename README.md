@@ -1,2 +1,2 @@
-# polyjoule-cell-tracker
+# Cell-tracker
 Track Cells
